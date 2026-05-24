@@ -13,6 +13,7 @@ const NotFound = lazy(() => import("./pages/NotFound.tsx"));
 
 const VarianteA = lazy(() => import("./pages/VarianteA.tsx"));
 const VariantB = lazy(() => import("./pages/VariantB.tsx"));
+const FullFace = lazy(() => import("./pages/FullFace.tsx"));
 
 
 const queryClient = new QueryClient();
@@ -79,6 +80,7 @@ const App = () => (
               <Route path="/variante-a" element={<VarianteA />} />
               <Route path="/variante-b" element={<VariantB />} />
               <Route path="/avaliacao" element={<Avaliacao />} />
+              <Route path="/full-face" element={<FullFace />} />
               
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
