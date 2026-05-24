@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Instituto Leal — Cream & Gold palette */
+    --background: 30 33% 94%;          /* #F5F0EB */
+    --background-alt: 30 43% 97%;      /* #FAF7F4 */
+    --foreground: 28 35% 18%;          /* #3D2E1E */
+
+    --card: 30 43% 97%;
+    --card-foreground: 28 35% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 28 35% 18%;
+
+    --primary: 35 36% 54%;             /* #B8975C gold */
+    --primary-foreground: 30 33% 94%;
+
+    --secondary: 28 35% 18%;           /* #3D2E1E dark brown */
+    --secondary-foreground: 30 33% 94%;
+
+    --muted: 30 43% 97%;
+    --muted-foreground: 25 15% 37%;    /* #6B5D4F */
+
+    --accent: 35 38% 40%;             /* #8C6D3F dark gold */
+    --accent-foreground: 30 33% 94%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 36% 54% / 0.3;
+    --input: 30 20% 85%;
+    --ring: 35 36% 54%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 35 36% 54%;               /* #B8975C */
+    --gold-dark: 35 38% 40%;          /* #8C6D3F */
+    --gold-light: 37 48% 66%;         /* #D4B87C */
+    --brown-dark: 28 35% 18%;         /* #3D2E1E */
+    --brown-medium: 25 15% 37%;       /* #6B5D4F */
+    --cream: 30 33% 94%;              /* #F5F0EB */
+    --cream-light: 30 43% 97%;        /* #FAF7F4 */
+    --whatsapp: 145 72% 46%;          /* #25D366 */
+    --whatsapp-hover: 145 73% 43%;    /* #1EBE56 */
+
+    /* Sidebar (unused but required) */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scrollPulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(8px);
+  }
+}
+
+.animate-fade-up {
+  opacity: 0;
+  animation: fadeUp 0.8s ease-out forwards;
+}
+
+.animate-scale-in {
+  opacity: 0;
+  animation: scaleIn 0.5s ease-out forwards;
+}
+
+.animate-scroll-pulse {
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+/* Hide scrollbar */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hero mini-carousel */
+@keyframes hero-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes hero-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.hero-pulse-text {
+  animation: hero-pulse 1s ease-in-out infinite;
+  transform-origin: center;
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instituto Leal — Harmonização Facial na Barra da Tijuca</title>
+    <meta name="description" content="Resultados naturais em harmonização facial com a Dra. Beatriz Leal. Botox, Preenchimento, Bioestimuladores e Lipo de Papada na Barra da Tijuca, RJ.">
+    <meta name="author" content="Instituto Leal" />
+
+    <!-- Resource hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="dns-prefetch" href="https://connect.facebook.net" />
+    <link rel="dns-prefetch" href="https://www.facebook.com" />
+    <link rel="dns-prefetch" href="https://player-vz-0641d86b-b96.tv.pandavideo.com.br" />
+
+    <!-- Hero LCP image is preloaded via the route component (Vite hashes asset URLs at build time) -->
+
+
+    <!-- Fonts: carregamento não-bloqueante (não atrasa o LCP). Texto usa fallback do sistema até a fonte chegar (display=swap). -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" /></noscript>
+
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:title" content="Instituto Leal — Harmonização Facial na Barra da Tijuca">
+    <meta name="twitter:title" content="Instituto Leal — Harmonização Facial na Barra da Tijuca">
+    <meta property="og:description" content="Resultados naturais em harmonização facial com a Dra. Beatriz Leal. Botox, Preenchimento, Bioestimuladores e Lipo de Papada na Barra da Tijuca, RJ.">
+    <meta name="twitter:description" content="Resultados naturais em harmonização facial com a Dra. Beatriz Leal. Botox, Preenchimento, Bioestimuladores e Lipo de Papada na Barra da Tijuca, RJ.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d66434c2-81f6-44cf-9d71-b4bed3d66007/id-preview-04ff4734--e70ec4dd-d714-4cc2-81b8-6694ee99072a.lovable.app-1775170213339.png">
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d66434c2-81f6-44cf-9d71-b4bed3d66007/id-preview-04ff4734--e70ec4dd-d714-4cc2-81b8-6694ee99072a.lovable.app-1775170213339.png">
+</head>
+
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1574255456967370&ev=PageView&noscript=1"
+    /></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-58845TTW"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Defer all 3rd-party tags until after page is interactive (após LCP)
+      // Carrega no primeiro de: load + 2s, primeira interação do usuário, ou 4s.
+      (function () {
+        var loaded = false;
+        function loadTags() {
+          if (loaded) return;
+          loaded = true;
+
+          // Google Tag Manager
+          (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0],
+              j = d.createElement(s),
+              dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+          })(window, document, 'script', 'dataLayer', 'GTM-58845TTW');
+
+          // Facebook Pixel
+          !(function (f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function () {
+              n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s);
+          })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+          window.fbq('init', '1574255456967370');
+          window.fbq('track', 'PageView');
+        }
+
+        var events = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
+        function onInteract() {
+          events.forEach(function (e) { window.removeEventListener(e, onInteract, { passive: true }); });
+          loadTags();
+        }
+        events.forEach(function (e) { window.addEventListener(e, onInteract, { passive: true }); });
+
+        if (document.readyState === 'complete') {
+          setTimeout(loadTags, 2000);
+        } else {
+          window.addEventListener('load', function () { setTimeout(loadTags, 2000); });
+        }
+        // Fallback máximo
+        setTimeout(loadTags, 6000);
+      })();
+    </script>
+  </body>
+</html>

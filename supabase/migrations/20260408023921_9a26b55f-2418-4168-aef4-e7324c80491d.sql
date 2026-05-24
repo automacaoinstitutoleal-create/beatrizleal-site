@@ -1,0 +1,1 @@
+ALTER TABLE public.analytics_sessions ADD COLUMN ab_variant TEXT DEFAULT NULL;
